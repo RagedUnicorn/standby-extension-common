@@ -2,7 +2,7 @@
 
 # Standby extension: Common
 
-The elements every discipline uses in [Standby](https://github.com/RagedUnicorn/standby):
+The elements every discipline uses in [Standby](https://github.com/RagedUnicorn/standby-editor):
 
 - **Steel**: popper, mini popper, round plate, square plate.
 - **Movers**: swinger, up-and-down, turner. Each takes the board of the stage's discipline from that discipline's extension.
