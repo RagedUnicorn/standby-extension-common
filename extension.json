@@ -7,7 +7,7 @@
     "de": "Allgemein",
     "fr": "Commun"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "standby": "0.1.0",
   "repository": "RagedUnicorn/standby-extension-common",
   "licence": "MIT",
