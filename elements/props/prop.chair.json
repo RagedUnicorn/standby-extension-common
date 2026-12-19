@@ -17,6 +17,44 @@
     "kind": "asset",
     "labelY": -208.3
   },
+  "views": [
+    {
+      "id": "uprange",
+      "rotations": [0],
+      "names": {
+        "en": "Facing uprange",
+        "de": "Zum Schützen",
+        "fr": "Face au tireur"
+      }
+    },
+    {
+      "id": "downrange",
+      "rotations": [180],
+      "names": {
+        "en": "Facing downrange",
+        "de": "Zu den Zielen",
+        "fr": "Face aux cibles"
+      }
+    },
+    {
+      "id": "left",
+      "rotations": [90],
+      "names": {
+        "en": "Facing left",
+        "de": "Nach links",
+        "fr": "Vers la gauche"
+      }
+    },
+    {
+      "id": "right",
+      "rotations": [270],
+      "names": {
+        "en": "Facing right",
+        "de": "Nach rechts",
+        "fr": "Vers la droite"
+      }
+    }
+  ],
   "physical": {
     "width": 450,
     "height": 900
@@ -27,7 +65,12 @@
   "surfaces": [
     {
       "top": 470,
-      "rect": [-220, -210, 220, 210]
+      "rect": [
+        -220,
+        -210,
+        220,
+        210
+      ]
     }
   ]
 }
